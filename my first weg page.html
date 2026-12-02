@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            margin: 24px;
+            background-color: #f7f7f7;
+        }
+        h1,h2{
+            color: #24527a;
+        }
+        table{
+            border-collapse: collapse;
+            width: 100%;
+            max-width: 500px;
+        }
+        th, td{
+            border: 1px solid #777;
+            padding: 8px;
+            text-align: left;
+        }
+        th{
+            background-color: #dceaf5;
+        
+        }
+        input, button{ 
+            margin: 6px 0;
+            padding: 8px;
+        }
+     iframe{
+            border: 1px solid #777;
+            margin-top: 10px;
+            background: white;
+        }
+    </style>
+
+
+</head>
+<body>
+   <h1>My first Web Page</h1>
+   <h2>1. A list</h2>
+   <ul>
+    <li>Apples</li>
+    <li>Bananas</li>
+    <li>Oranges</li>
+   </ul>
+
+   <h2>2. A table</h2>
+   <table>
+    <tr>
+        <th>Name</th>
+        <th>Favourite colour</th>
+    </tr>
+    <tr>
+        <td>Deepika</td>
+        <td>Pink</td>
+    </tr>
+    <tr>
+        <td>Anjali</td>
+        <td>Blue</td>
+    </tr>
+</table>
+<h2>3. An iframe</h2>
+<p>An iframe displays another small HTML page inside this page:</p>
+<iframe
+    title="Small example page"
+    width="300"
+    height="100"
+    srcdoc="<h2>Hello!</h2><p>This content is inside an iframe.</p>">
+</iframe>
+<h2>4.A form</h2>
+<form>
+    <label for="name">Your name:</label><br>
+    <input type="text" id="name" name="name" placeholder="Enter your name"><br>
+
+    <label for="email">Your email:</label><br>
+    <input type="email" id="email" name="email" placeholder="name@example.com"><br>
+    <button type="submit">Send</button>
+</form>
+
+</body>
+</html>
